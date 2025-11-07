@@ -48,14 +48,14 @@ O modelo alcançou uma alta performance:
 
 | Métrica | Valor |
 | :--- | :--- |
-| **Acurácia** | 0.9480 |
+| **Acurácia** | 0.9160 |
 
 #### Relatório de Classificação (com Threshold = 0.5)
 
 | Classe | Precisão | Recall | F1-Score | Suporte |
 | :--- | :--- | :--- | :--- | :--- |
-| Não Comprou (0) | 0.93 | 0.99 | 0.96 | 159 |
-| Comprou (1) | 0.97 | 0.86 | 0.91 | 91 |
+| Não Comprou (0) | 0.93 | 0.93 | 0.93 | 150 |
+| Comprou (1) | 0.89 | 0.90 | 0.90 | 100 |
 
 ### Importância das Variáveis (*Feature Importance*)
 
